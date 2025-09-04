@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+    background-color: #f7f7f7;
+    background-image: url(./images/f6894b86163fee7ce1c082a6723ed830.jpg);
+}
+
+header{
+    width: 100%;
+    height: 15%;
+    /*background-color: orange;*/
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0px 50px;
+}
+
+header img{
+    width: 200px;
+}
+
+.links{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.links a{
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+.links i{
+    background-color: grey;
+    border-radius: 50px;
+    padding: 10px;
+}
+
+#user{
+    margin-left: 50px;
+}
+
+#one{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    height: 85%;
+}
+
+#one h1{
+    font-size: 80px;
+    width: 50%;
+    font-weight: 500;
+    text-align: center;
+
+}
+
+#card-holder{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card{
+    width: 180px;
+    height: 180px;
+    background-color: rgb(38, 133, 102);
+    border-radius: 20px;
+    margin-left: -50px;
+    background-size: cover;
+    background-position: center;
+    border-style: solid;
+    border-color: black;
+    transition: all cubic-bezier(0.19, 1, 0.22, 1);
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+}
+
+.card:nth-child(1){
+    background-image: url(./images/31316570-0dd1-4816-8402-a68f21fef54d.jpeg) ;
+    rotate:-10deg;
+    margin-bottom:-66px ;
+}
+
+.card:nth-child(2){
+    background-image: url(./images/WhatsApp\ Image\ 2025-09-04\ at\ 2.14.55\ AM.jpeg) ;
+    rotate:-7deg ;
+    margin-bottom:-33px ;
+}
+
+.card:nth-child(3){
+    background-image:url(./images/WhatsApp\ Image\ 2025-09-04\ at\ 2.14.55\ AM\ \(1\).jpeg) ;
+    rotate:-5deg ;
+    margin-bottom:0px ;
+}
+
+.card:nth-child(4){
+    background-image:url(./images/WhatsApp\ Image\ 2025-09-04\ at\ 2.14.56\ AM.jpeg) ;
+    rotate:0deg;
+    margin-bottom:0px ;
+}
+
+.card:nth-child(5){
+    background-image:url(./images/WhatsApp\ Image\ 2025-09-04\ at\ 2.14.56\ AM\ \(1\).jpeg) ;
+    rotate: 5deg;
+    margin-bottom: 0px;
+}
+
+.card:nth-child(6){
+    background-image: url(./images/WhatsApp\ Image\ 2025-09-04\ at\ 2.14.56\ AM\ \(2\).jpeg);
+    rotate:7deg ;
+    margin-bottom:-33px ;
+}
+
+.card:nth-child(7){
+    background-image: url(./images/WhatsApp\ Image\ 2025-09-04\ at\ 2.14.57\ AM.jpeg);
+    rotate: 10deg;
+    margin-bottom:-66px ;
+
+}
+
+.card:hover{
+    transform: translateY(-50px);
+}
+
+#one p{
+    font-size: 15px;
+    width: 35%;
+    text-align: center;
+}
+
+#one button{
+    padding: 16px 32px;
+    border-radius: 50px;
+    border: none;
+    background-color: black;
+    color: white;
+}
+
+#one button:nth-child(2){
+    background-color:rgb(198, 187, 187);
+    color: #000;
+}
